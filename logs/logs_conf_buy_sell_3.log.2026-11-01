@@ -1,0 +1,405 @@
+2026-10-31 23:03:53,229 - 100662 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.01099600 ETH-USDT at 2273.55
+2026-10-31 23:03:53,376 - 100662 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793498633.0, "order_id": "sell://ETH-USDT/c54d66c49b6824242867b6c5ad", "trading_pair": "ETH-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "2273.5540000000", "amount": "0.0109960", "trade_fee": {"percent": "0.001", "percent_token": null, "flat_fees": []}, "exchange_trade_id": "1793498633229157", "exchange_order_id": "", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "None_PaperTrade"}
+2026-10-31 23:03:53,376 - 100662 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT ETH-USDT: base 0.0109960 quote 24.97499978421600000000
+2026-10-31 23:03:53,377 - 100662 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #4 completed
+2026-10-31 23:03:53,535 - 100662 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793498633.0, "order_id": "sell://ETH-USDT/c54d66c49b6824242867b6c5ad", "base_asset": "ETH", "quote_asset": "USDT", "base_asset_amount": "0.0109960", "quote_asset_amount": "24.97499978421600000000", "order_type": "OrderType.LIMIT", "exchange_order_id": null, "event_name": "SellOrderCompletedEvent", "event_source": "None_PaperTrade"}
+2026-10-31 23:03:54,001 - 100662 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #05
+2026-10-31 23:03:54,002 - 100662 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #5 buy placed
+2026-10-31 23:03:54,235 - 100662 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793498634.0, "type": "OrderType.LIMIT", "trading_pair": "ETH-USDT", "amount": "0.0109911", "price": "2274.5650000000", "order_id": "buy://ETH-USDT/49c028cda5b88436c4fdd1c8e5", "creation_timestamp": 1793498634.0, "exchange_order_id": null, "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "None_PaperTrade"}
+2026-10-31 23:03:54,237 - 100662 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.01099110 ETH-USDT at 2274.56
+2026-10-31 23:03:54,403 - 100662 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793498634.0, "order_id": "buy://ETH-USDT/49c028cda5b88436c4fdd1c8e5", "trading_pair": "ETH-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "2274.5650000000", "amount": "0.0109911", "trade_fee": {"percent": "0.001", "percent_token": null, "flat_fees": []}, "exchange_trade_id": "1793498634237021", "exchange_order_id": "", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "None_PaperTrade"}
+2026-10-31 23:03:54,553 - 100662 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT ETH-USDT: base 0.0109801089 quote 24.99997137150000000
+2026-10-31 23:03:54,554 - 100662 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793498634.0, "order_id": "buy://ETH-USDT/49c028cda5b88436c4fdd1c8e5", "base_asset": "ETH", "quote_asset": "USDT", "base_asset_amount": "0.0109801089", "quote_asset_amount": "24.99997137150000000", "order_type": "OrderType.LIMIT", "exchange_order_id": null, "event_name": "BuyOrderCompletedEvent", "event_source": "None_PaperTrade"}
+2026-10-31 23:03:55,001 - 100662 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #05
+2026-10-31 23:03:55,002 - 100662 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 2280.260523
+2026-10-31 23:03:55,003 - 100662 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #5 sell placed
+2026-10-31 23:03:55,245 - 100662 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793498635.0, "type": "OrderType.LIMIT", "trading_pair": "ETH-USDT", "amount": "0.0109636", "price": "2280.2610000000", "order_id": "sell://ETH-USDT/05923a39491e5d8cc2688c775a", "creation_timestamp": 1793498635.0, "exchange_order_id": null, "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 00:00:57,497 - 100662 - hummingbot.core.rate_oracle.sources.rate_source_base - ERROR - Unexpected error while retrieving rates from Gate.IO. Check the log file for more info.
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1574, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1190, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1221, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/base_events.py", line 940, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/socket.py", line 983, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/core/rate_oracle/sources/gate_io_rate_source.py", line 26, in get_prices
+    records = await self._exchange._api_get(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/connector/exchange_py_base.py", line 903, in _api_get
+    return await self._api_request(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/connector/exchange_py_base.py", line 946, in _api_request
+    request_result = await rest_assistant.execute_request(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/core/web_assistant/rest_assistant.py", line 48, in execute_request
+    response = await self.execute_request_and_get_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/core/web_assistant/rest_assistant.py", line 95, in execute_request_and_get_response
+    response = await self.call(request=request, timeout=timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/core/web_assistant/rest_assistant.py", line 109, in call
+    resp = await wait_for(self._connection.call(request), timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/tasks.py", line 514, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/core/web_assistant/connections/rest_connection.py", line 11, in call
+    aiohttp_resp = await self._client_session.request(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1580, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host api.gateio.ws:443 ssl:default [Temporary failure in name resolution]
+2026-11-01 00:01:19,346 - 100662 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.NOT_CONNECTED. Stopping networking...
+2026-11-01 00:02:29,359 - 100662 - hummingbot.core.rate_oracle.sources.rate_source_base - ERROR - Unexpected error while retrieving rates from Gate.IO. Check the log file for more info.
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1574, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1190, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1221, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/base_events.py", line 940, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/socket.py", line 983, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/core/rate_oracle/sources/gate_io_rate_source.py", line 26, in get_prices
+    records = await self._exchange._api_get(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/connector/exchange_py_base.py", line 903, in _api_get
+    return await self._api_request(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/connector/exchange_py_base.py", line 946, in _api_request
+    request_result = await rest_assistant.execute_request(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/core/web_assistant/rest_assistant.py", line 48, in execute_request
+    response = await self.execute_request_and_get_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/core/web_assistant/rest_assistant.py", line 95, in execute_request_and_get_response
+    response = await self.call(request=request, timeout=timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/core/web_assistant/rest_assistant.py", line 109, in call
+    resp = await wait_for(self._connection.call(request), timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/tasks.py", line 514, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/core/web_assistant/connections/rest_connection.py", line 11, in call
+    aiohttp_resp = await self._client_session.request(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1580, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host api.gateio.ws:443 ssl:default [Temporary failure in name resolution]
+2026-11-01 00:03:32,273 - 100662 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.CONNECTED. Starting networking...
+2026-11-01 00:31:31,245 - 100662 - hummingbot.core.trading_core - INFO - Strategy stopped successfully
+2026-11-01 00:31:31,459 - 100662 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793503891.0, "order_id": "sell://ETH-USDT/05923a39491e5d8cc2688c775a", "exchange_order_id": null, "event_name": "OrderCancelledEvent", "event_source": "None_PaperTrade"}
+2026-11-01 00:31:32,542 - 100662 - hummingbot.core.trading_core - INFO - Clock stopped successfully
+2026-11-01 00:31:32,684 - 100662 - hummingbot.client.hummingbot_application - ERROR - MQTT is already stopped!
+2026-11-01 19:05:19,345 - 10383 - hummingbot.core.trading_core - INFO - Markets recorder initialized with database: conf_buy_sell_3
+2026-11-01 19:05:19,417 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Started
+2026-11-01 19:05:19,417 - 10383 - hummingbot.core.trading_core - INFO - Creating the clock with tick size: 1.0
+2026-11-01 19:05:19,417 - 10383 - hummingbot.core.trading_core - INFO - Clock started successfully
+2026-11-01 19:05:19,420 - 10383 - hummingbot.core.trading_core - INFO - 'buy_sell' strategy execution started.
+2026-11-01 19:05:19,421 - 10383 - hummingbot.core.trading_core - INFO - Strategy buy_sell started successfully
+2026-11-01 19:05:19,456 - 10383 - hummingbot.core.network_iterator - INFO - Network status has changed to NetworkStatus.CONNECTED. Starting networking...
+2026-11-01 19:05:20,001 - 10383 - hummingbot.strategy.strategy_v2_base - WARNING - binance is not ready. Please wait...
+2026-11-01 19:05:20,415 - 10383 - hummingbot.connector.exchange.binance.binance_api_order_book_data_source.BinanceAPIOrderBookDataSource - INFO - Subscribed to public order book and trade channels...
+2026-11-01 19:05:20,686 - 10383 - hummingbot.core.data_type.order_book_tracker - INFO - Initialized order book for ETH-USDT. 1/1 completed.
+2026-11-01 19:05:21,001 - 10383 - hummingbot.strategy.strategy_v2_base - WARNING - binance is not ready. Please wait...
+2026-11-01 19:05:22,569 - 10383 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.CONNECTED. Starting networking...
+2026-11-01 19:05:23,001 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #01
+2026-11-01 19:05:23,032 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #1 buy placed
+2026-11-01 19:05:23,387 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793570723.0, "type": "OrderType.LIMIT", "trading_pair": "ETH-USDT", "amount": "0.0110526", "price": "2261.9050000000", "order_id": "buy://ETH-USDT/9023ad6b4a2d743182d515d9f1", "creation_timestamp": 1793570723.0, "exchange_order_id": null, "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 19:05:58,649 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.01105260 ETH-USDT at 2261.90
+2026-11-01 19:05:58,650 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793570758.0, "order_id": "buy://ETH-USDT/9023ad6b4a2d743182d515d9f1", "trading_pair": "ETH-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "2261.9050000000", "amount": "0.0110526", "trade_fee": {"percent": "0.001", "percent_token": null, "flat_fees": []}, "exchange_trade_id": "1793570758436285", "exchange_order_id": "", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "None_PaperTrade"}
+2026-11-01 19:05:58,874 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT ETH-USDT: base 0.0110415474 quote 24.99993120300000000
+2026-11-01 19:05:58,875 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793570758.0, "order_id": "buy://ETH-USDT/9023ad6b4a2d743182d515d9f1", "base_asset": "ETH", "quote_asset": "USDT", "base_asset_amount": "0.0110415474", "quote_asset_amount": "24.99993120300000000", "order_type": "OrderType.LIMIT", "exchange_order_id": null, "event_name": "BuyOrderCompletedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 19:05:59,017 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #01
+2026-11-01 19:05:59,017 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 2267.568823
+2026-11-01 19:05:59,018 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #1 sell placed
+2026-11-01 19:05:59,182 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793570759.0, "type": "OrderType.LIMIT", "trading_pair": "ETH-USDT", "amount": "0.0110250", "price": "2267.5690000000", "order_id": "sell://ETH-USDT/fbb0d161d0afc3f9e4101dc6ef", "creation_timestamp": 1793570759.0, "exchange_order_id": null, "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 20:09:12,539 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.01102500 ETH-USDT at 2267.57
+2026-11-01 20:09:12,540 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793574552.0, "order_id": "sell://ETH-USDT/fbb0d161d0afc3f9e4101dc6ef", "trading_pair": "ETH-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "2267.5690000000", "amount": "0.0110250", "trade_fee": {"percent": "0.001", "percent_token": null, "flat_fees": []}, "exchange_trade_id": "1793574552360385", "exchange_order_id": "", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "None_PaperTrade"}
+2026-11-01 20:09:12,698 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT ETH-USDT: base 0.0110250 quote 24.97494827677500000000
+2026-11-01 20:09:12,698 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #1 completed
+2026-11-01 20:09:12,699 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793574552.0, "order_id": "sell://ETH-USDT/fbb0d161d0afc3f9e4101dc6ef", "base_asset": "ETH", "quote_asset": "USDT", "base_asset_amount": "0.0110250", "quote_asset_amount": "24.97494827677500000000", "order_type": "OrderType.LIMIT", "exchange_order_id": null, "event_name": "SellOrderCompletedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 20:09:13,031 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #02
+2026-11-01 20:09:13,032 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #2 buy placed
+2026-11-01 20:09:13,248 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793574553.0, "type": "OrderType.LIMIT", "trading_pair": "ETH-USDT", "amount": "0.0110201", "price": "2268.5750000000", "order_id": "buy://ETH-USDT/07854b3bf7a2aca199fde840e1", "creation_timestamp": 1793574553.0, "exchange_order_id": null, "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 20:09:13,415 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.01102010 ETH-USDT at 2268.58
+2026-11-01 20:09:13,416 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793574553.0, "order_id": "buy://ETH-USDT/07854b3bf7a2aca199fde840e1", "trading_pair": "ETH-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "2268.5750000000", "amount": "0.0110201", "trade_fee": {"percent": "0.001", "percent_token": null, "flat_fees": []}, "exchange_trade_id": "1793574553257047", "exchange_order_id": "", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "None_PaperTrade"}
+2026-11-01 20:09:13,583 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT ETH-USDT: base 0.0110090799 quote 24.99992335750000000
+2026-11-01 20:09:13,584 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793574553.0, "order_id": "buy://ETH-USDT/07854b3bf7a2aca199fde840e1", "base_asset": "ETH", "quote_asset": "USDT", "base_asset_amount": "0.0110090799", "quote_asset_amount": "24.99992335750000000", "order_type": "OrderType.LIMIT", "exchange_order_id": null, "event_name": "BuyOrderCompletedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 20:09:14,009 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #02
+2026-11-01 20:09:14,009 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 2274.255524
+2026-11-01 20:09:14,009 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #2 sell placed
+2026-11-01 20:09:14,184 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793574554.0, "type": "OrderType.LIMIT", "trading_pair": "ETH-USDT", "amount": "0.0109926", "price": "2274.2560000000", "order_id": "sell://ETH-USDT/6eca6a9eca9a4ee443336bd214", "creation_timestamp": 1793574554.0, "exchange_order_id": null, "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 20:13:27,360 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.01099260 ETH-USDT at 2274.26
+2026-11-01 20:13:27,361 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793574807.0, "order_id": "sell://ETH-USDT/6eca6a9eca9a4ee443336bd214", "trading_pair": "ETH-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "2274.2560000000", "amount": "0.0109926", "trade_fee": {"percent": "0.001", "percent_token": null, "flat_fees": []}, "exchange_trade_id": "1793574807207244", "exchange_order_id": "", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "None_PaperTrade"}
+2026-11-01 20:13:27,519 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT ETH-USDT: base 0.0109926 quote 24.97498651909440000000
+2026-11-01 20:13:27,519 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #2 completed
+2026-11-01 20:13:27,520 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793574807.0, "order_id": "sell://ETH-USDT/6eca6a9eca9a4ee443336bd214", "base_asset": "ETH", "quote_asset": "USDT", "base_asset_amount": "0.0109926", "quote_asset_amount": "24.97498651909440000000", "order_type": "OrderType.LIMIT", "exchange_order_id": null, "event_name": "SellOrderCompletedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 20:13:28,000 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #03
+2026-11-01 20:13:28,001 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #3 buy placed
+2026-11-01 20:13:28,211 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793574808.0, "type": "OrderType.LIMIT", "trading_pair": "ETH-USDT", "amount": "0.0109810", "price": "2276.6550000000", "order_id": "buy://ETH-USDT/1e0a9eff226d647ea23b7d0024", "creation_timestamp": 1793574808.0, "exchange_order_id": null, "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 20:13:28,362 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.01098100 ETH-USDT at 2276.66
+2026-11-01 20:13:28,363 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793574808.0, "order_id": "buy://ETH-USDT/1e0a9eff226d647ea23b7d0024", "trading_pair": "ETH-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "2276.6550000000", "amount": "0.0109810", "trade_fee": {"percent": "0.001", "percent_token": null, "flat_fees": []}, "exchange_trade_id": "1793574808214718", "exchange_order_id": "", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "None_PaperTrade"}
+2026-11-01 20:13:28,504 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT ETH-USDT: base 0.0109700190 quote 24.99994855500000000
+2026-11-01 20:13:28,505 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793574808.0, "order_id": "buy://ETH-USDT/1e0a9eff226d647ea23b7d0024", "base_asset": "ETH", "quote_asset": "USDT", "base_asset_amount": "0.0109700190", "quote_asset_amount": "24.99994855500000000", "order_type": "OrderType.LIMIT", "exchange_order_id": null, "event_name": "BuyOrderCompletedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 20:13:29,000 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #03
+2026-11-01 20:13:29,001 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 2282.355757
+2026-11-01 20:13:29,001 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #3 sell placed
+2026-11-01 20:13:29,230 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793574809.0, "type": "OrderType.LIMIT", "trading_pair": "ETH-USDT", "amount": "0.0109535", "price": "2282.3560000000", "order_id": "sell://ETH-USDT/6a6ea9d96a16c8906e1dc95dff", "creation_timestamp": 1793574809.0, "exchange_order_id": null, "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 21:00:36,373 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.01095350 ETH-USDT at 2282.36
+2026-11-01 21:00:36,374 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793577636.0, "order_id": "sell://ETH-USDT/6a6ea9d96a16c8906e1dc95dff", "trading_pair": "ETH-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "2282.3560000000", "amount": "0.0109535", "trade_fee": {"percent": "0.001", "percent_token": null, "flat_fees": []}, "exchange_trade_id": "1793577636228119", "exchange_order_id": "", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "None_PaperTrade"}
+2026-11-01 21:00:36,523 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT ETH-USDT: base 0.0109535 quote 24.97478665955400000000
+2026-11-01 21:00:36,523 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #3 completed
+2026-11-01 21:00:36,524 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793577636.0, "order_id": "sell://ETH-USDT/6a6ea9d96a16c8906e1dc95dff", "base_asset": "ETH", "quote_asset": "USDT", "base_asset_amount": "0.0109535", "quote_asset_amount": "24.97478665955400000000", "order_type": "OrderType.LIMIT", "exchange_order_id": null, "event_name": "SellOrderCompletedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 21:00:37,000 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #04
+2026-11-01 21:00:37,000 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #4 buy placed
+2026-11-01 21:00:37,249 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793577637.0, "type": "OrderType.LIMIT", "trading_pair": "ETH-USDT", "amount": "0.0109534", "price": "2282.3850000000", "order_id": "buy://ETH-USDT/3e6e6c574fed5a92ebc4797f2a", "creation_timestamp": 1793577637.0, "exchange_order_id": null, "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 21:00:37,399 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.01095340 ETH-USDT at 2282.38
+2026-11-01 21:00:37,400 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793577637.0, "order_id": "buy://ETH-USDT/3e6e6c574fed5a92ebc4797f2a", "trading_pair": "ETH-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "2282.3850000000", "amount": "0.0109534", "trade_fee": {"percent": "0.001", "percent_token": null, "flat_fees": []}, "exchange_trade_id": "1793577637250966", "exchange_order_id": "", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "None_PaperTrade"}
+2026-11-01 21:00:37,542 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT ETH-USDT: base 0.0109424466 quote 24.99987585900000000
+2026-11-01 21:00:37,542 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793577637.0, "order_id": "buy://ETH-USDT/3e6e6c574fed5a92ebc4797f2a", "base_asset": "ETH", "quote_asset": "USDT", "base_asset_amount": "0.0109424466", "quote_asset_amount": "24.99987585900000000", "order_type": "OrderType.LIMIT", "exchange_order_id": null, "event_name": "BuyOrderCompletedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 21:00:38,049 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #04
+2026-11-01 21:00:38,049 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 2288.100105
+2026-11-01 21:00:38,049 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #4 sell placed
+2026-11-01 21:00:38,226 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793577638.0, "type": "OrderType.LIMIT", "trading_pair": "ETH-USDT", "amount": "0.0109260", "price": "2288.1000000000", "order_id": "sell://ETH-USDT/09173ca6240026f1bca4d439ab", "creation_timestamp": 1793577638.0, "exchange_order_id": null, "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 22:08:54,646 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.01092600 ETH-USDT at 2288.10
+2026-11-01 22:08:54,647 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793581734.0, "order_id": "sell://ETH-USDT/09173ca6240026f1bca4d439ab", "trading_pair": "ETH-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "2288.1000000000", "amount": "0.0109260", "trade_fee": {"percent": "0.001", "percent_token": null, "flat_fees": []}, "exchange_trade_id": "1793581734477344", "exchange_order_id": "", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "None_PaperTrade"}
+2026-11-01 22:08:54,830 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT ETH-USDT: base 0.0109260 quote 24.97478081940000000000
+2026-11-01 22:08:54,830 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #4 completed
+2026-11-01 22:08:54,831 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793581734.0, "order_id": "sell://ETH-USDT/09173ca6240026f1bca4d439ab", "base_asset": "ETH", "quote_asset": "USDT", "base_asset_amount": "0.0109260", "quote_asset_amount": "24.97478081940000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": null, "event_name": "SellOrderCompletedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 22:08:55,000 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #05
+2026-11-01 22:08:55,000 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #5 buy placed
+2026-11-01 22:08:55,172 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793581735.0, "type": "OrderType.LIMIT", "trading_pair": "ETH-USDT", "amount": "0.0109203", "price": "2289.2950000000", "order_id": "buy://ETH-USDT/731998b5e8fd822f40f4ec4ef8", "creation_timestamp": 1793581735.0, "exchange_order_id": null, "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 22:08:55,339 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.01092030 ETH-USDT at 2289.30
+2026-11-01 22:08:55,340 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793581735.0, "order_id": "buy://ETH-USDT/731998b5e8fd822f40f4ec4ef8", "trading_pair": "ETH-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "2289.2950000000", "amount": "0.0109203", "trade_fee": {"percent": "0.001", "percent_token": null, "flat_fees": []}, "exchange_trade_id": "1793581735178580", "exchange_order_id": "", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "None_PaperTrade"}
+2026-11-01 22:08:55,507 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT ETH-USDT: base 0.0109093797 quote 24.99978818850000000
+2026-11-01 22:08:55,507 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793581735.0, "order_id": "buy://ETH-USDT/731998b5e8fd822f40f4ec4ef8", "base_asset": "ETH", "quote_asset": "USDT", "base_asset_amount": "0.0109093797", "quote_asset_amount": "24.99978818850000000", "order_type": "OrderType.LIMIT", "exchange_order_id": null, "event_name": "BuyOrderCompletedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 22:08:56,001 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #05
+2026-11-01 22:08:56,001 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 2295.027407
+2026-11-01 22:08:56,002 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #5 sell placed
+2026-11-01 22:08:56,208 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793581736.0, "type": "OrderType.LIMIT", "trading_pair": "ETH-USDT", "amount": "0.0108931", "price": "2295.0270000000", "order_id": "sell://ETH-USDT/06453f34067bd48b6161231c73", "creation_timestamp": 1793581736.0, "exchange_order_id": null, "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 22:22:46,828 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.01089310 ETH-USDT at 2295.03
+2026-11-01 22:22:46,829 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793582566.0, "order_id": "sell://ETH-USDT/06453f34067bd48b6161231c73", "trading_pair": "ETH-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "2295.0270000000", "amount": "0.0108931", "trade_fee": {"percent": "0.001", "percent_token": null, "flat_fees": []}, "exchange_trade_id": "1793582566655782", "exchange_order_id": "", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "None_PaperTrade"}
+2026-11-01 22:22:46,995 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT ETH-USDT: base 0.0108931 quote 24.97495865508630000000
+2026-11-01 22:22:46,995 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #5 completed
+2026-11-01 22:22:46,996 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793582566.0, "order_id": "sell://ETH-USDT/06453f34067bd48b6161231c73", "base_asset": "ETH", "quote_asset": "USDT", "base_asset_amount": "0.0108931", "quote_asset_amount": "24.97495865508630000000", "order_type": "OrderType.LIMIT", "exchange_order_id": null, "event_name": "SellOrderCompletedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 22:22:47,105 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #06
+2026-11-01 22:22:47,105 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #6 buy placed
+2026-11-01 22:22:47,320 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793582567.0, "type": "OrderType.LIMIT", "trading_pair": "ETH-USDT", "amount": "0.0108952", "price": "2294.5750000000", "order_id": "buy://ETH-USDT/598076f06b328069a885298e0c", "creation_timestamp": 1793582567.0, "exchange_order_id": null, "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 22:22:52,573 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - BUY 0.01089520 ETH-USDT at 2294.58
+2026-11-01 22:22:52,574 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793582572.0, "order_id": "buy://ETH-USDT/598076f06b328069a885298e0c", "trading_pair": "ETH-USDT", "trade_type": "TradeType.BUY", "order_type": "OrderType.LIMIT", "price": "2294.5750000000", "amount": "0.0108952", "trade_fee": {"percent": "0.001", "percent_token": null, "flat_fees": []}, "exchange_trade_id": "1793582572432114", "exchange_order_id": "", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "None_PaperTrade"}
+2026-11-01 22:22:52,724 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Buy completed LIMIT ETH-USDT: base 0.0108843048 quote 24.99985354000000000
+2026-11-01 22:22:52,725 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793582572.0, "order_id": "buy://ETH-USDT/598076f06b328069a885298e0c", "base_asset": "ETH", "quote_asset": "USDT", "base_asset_amount": "0.0108843048", "quote_asset_amount": "24.99985354000000000", "order_type": "OrderType.LIMIT", "exchange_order_id": null, "event_name": "BuyOrderCompletedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 22:22:53,000 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Second step of cycle count #06
+2026-11-01 22:22:53,001 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - factor 1.002504, sell_price 2300.320628
+2026-11-01 22:22:53,001 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #6 sell placed
+2026-11-01 22:22:53,208 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793582573.0, "type": "OrderType.LIMIT", "trading_pair": "ETH-USDT", "amount": "0.0108680", "price": "2300.3210000000", "order_id": "sell://ETH-USDT/2c099135a02a165163b8a77ee4", "creation_timestamp": 1793582573.0, "exchange_order_id": null, "leverage": 1, "position": "NIL", "event_name": "SellOrderCreatedEvent", "event_source": "None_PaperTrade"}
+2026-11-01 23:42:00,827 - 10383 - hummingbot.connector.exchange.binance.binance_api_order_book_data_source.BinanceAPIOrderBookDataSource - ERROR - Unexpected error when processing public trade updates from exchange
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/core/data_type/order_book_tracker_data_source.py", line 151, in listen_for_trades
+    await self._parse_trade_message(raw_message=trade_event, message_queue=output)
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/connector/exchange/binance/binance_api_order_book_data_source.py", line 125, in _parse_trade_message
+    trading_pair = await self._connector.trading_pair_associated_to_exchange_symbol(symbol=raw_message["s"])
+                                                                                           ~~~~~~~~~~~^^^^^
+KeyError: 's'
+2026-11-01 23:53:05,876 - 10383 - hummingbot.connector.exchange.binance.binance_api_order_book_data_source.BinanceAPIOrderBookDataSource - WARNING - The websocket connection was closed (The WS connection was closed unexpectedly. Close code = 1001 msg data: 1001)
+2026-11-01 23:53:06,864 - 10383 - hummingbot.connector.exchange.binance.binance_api_order_book_data_source.BinanceAPIOrderBookDataSource - INFO - Subscribed to public order book and trade channels...
+2026-11-02 00:00:29,793 - 10383 - hummingbot.core.rate_oracle.sources.rate_source_base - ERROR - Unexpected error while retrieving rates from Gate.IO. Check the log file for more info.
+Traceback (most recent call last):
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1574, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1165, in _resolve_host
+    await future
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1221, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/base_events.py", line 940, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/socket.py", line 983, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -3] Temporary failure in name resolution
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/core/rate_oracle/sources/gate_io_rate_source.py", line 26, in get_prices
+    records = await self._exchange._api_get(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/connector/exchange_py_base.py", line 903, in _api_get
+    return await self._api_request(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/connector/exchange_py_base.py", line 946, in _api_request
+    request_result = await rest_assistant.execute_request(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/core/web_assistant/rest_assistant.py", line 48, in execute_request
+    response = await self.execute_request_and_get_response(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/core/web_assistant/rest_assistant.py", line 95, in execute_request_and_get_response
+    response = await self.call(request=request, timeout=timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/core/web_assistant/rest_assistant.py", line 109, in call
+    resp = await wait_for(self._connection.call(request), timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/asyncio/tasks.py", line 514, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/hilton/git_release/hummingbot-2.17.0/hummingbot/core/web_assistant/connections/rest_connection.py", line 11, in call
+    aiohttp_resp = await self._client_session.request(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hilton/miniconda3/envs/hummingbot/lib/python3.13/site-packages/aiohttp/connector.py", line 1580, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host api.gateio.ws:443 ssl:default [Temporary failure in name resolution]
+2026-11-02 00:00:29,892 - 10383 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.NOT_CONNECTED. Stopping networking...
+2026-11-02 00:01:42,182 - 10383 - hummingbot.core.rate_oracle.rate_oracle - INFO - Network status has changed to NetworkStatus.CONNECTED. Starting networking...
+2026-11-02 00:24:45,802 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - SELL 0.01086800 ETH-USDT at 2300.32
+2026-11-02 00:24:45,803 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793589885.0, "order_id": "sell://ETH-USDT/2c099135a02a165163b8a77ee4", "trading_pair": "ETH-USDT", "trade_type": "TradeType.SELL", "order_type": "OrderType.LIMIT", "price": "2300.3210000000", "amount": "0.0108680", "trade_fee": {"percent": "0.001", "percent_token": null, "flat_fees": []}, "exchange_trade_id": "1793589885655255", "exchange_order_id": "", "leverage": 1, "position": "NIL", "event_name": "OrderFilledEvent", "event_source": "None_PaperTrade"}
+2026-11-02 00:24:45,952 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Sell completed LIMIT ETH-USDT: base 0.0108680 quote 24.97488873937200000000
+2026-11-02 00:24:45,953 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Buy sell cycle #6 completed
+2026-11-02 00:24:45,954 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793589885.0, "order_id": "sell://ETH-USDT/2c099135a02a165163b8a77ee4", "base_asset": "ETH", "quote_asset": "USDT", "base_asset_amount": "0.0108680", "quote_asset_amount": "24.97488873937200000000", "order_type": "OrderType.LIMIT", "exchange_order_id": null, "event_name": "SellOrderCompletedEvent", "event_source": "None_PaperTrade"}
+2026-11-02 00:24:46,081 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Will start cycle count #07
+2026-11-02 00:24:46,082 - 10383 - hummingbot.strategy.strategy_v2_base - INFO - Cycle #7 buy placed
+2026-11-02 00:24:46,245 - 10383 - hummingbot.core.event.event_reporter - EVENT_LOG - {"timestamp": 1793589886.0, "type": "OrderType.LIMIT", "trading_pair": "ETH-USDT", "amount": "0.0108685", "price": "2300.2050000000", "order_id": "buy://ETH-USDT/61131cb7c3261138175f662646", "creation_timestamp": 1793589886.0, "exchange_order_id": null, "leverage": 1, "position": "NIL", "event_name": "BuyOrderCreatedEvent", "event_source": "None_PaperTrade"}
